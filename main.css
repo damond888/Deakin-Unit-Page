@@ -1,4 +1,8 @@
-
+.header {
+    background-color: #004f3a;
+    text-align: right;
+    padding: 10px;
+}
 
 h1 {
   font-size: 40px;
